@@ -22,8 +22,8 @@
     <rect x="0.75" y="0.75" width="1198.5" height="94.5" rx="13.25" stroke="#CBD5E1" stroke-width="1.5"/>
     <rect width="1200" height="3" fill="url(#f-line-l)"/>
     <path d="M0 72 Q 300 42, 600 68 T 1200 58 L 1200 96 L 0 96 Z" fill="#0D9488" fill-opacity="0.09"/>
-    <text x="600" y="54" text-anchor="middle" fill="#1E293B" font-size="13.5" font-weight="600" letter-spacing="0.4" class="mono">
-      Himanshu Rattan  <tspan fill="#0D9488">·</tspan>  Pune, India  <tspan fill="#0284C7">·</tspan>  himanshu.rattan01@gmail.com  <tspan fill="#D97706">·</tspan>  himanshur-debug.github.io
+    <text x="600" y="56" text-anchor="middle" fill="#1E293B" font-size="22" font-weight="600" letter-spacing="0.4" class="mono">
+      Himanshu Rattan  <tspan fill="#0D9488">·</tspan>  Pune, India  <tspan fill="#0284C7">·</tspan>  himanshur-debug.github.io
     </text>
   </g>
 </svg>
