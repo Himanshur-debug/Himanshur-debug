@@ -1,0 +1,28 @@
+<svg width="1200" height="96" viewBox="0 0 1200 96" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Footer banner for Himanshu Rattan">
+  <defs>
+    <linearGradient id="f-bg-d" x1="0" y1="0" x2="1200" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#07111A"/>
+      <stop offset="50%" stop-color="#0B1926"/>
+      <stop offset="100%" stop-color="#071822"/>
+    </linearGradient>
+    <linearGradient id="f-line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#14B8A6"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <clipPath id="f-clip">
+      <rect width="1200" height="96" rx="14"/>
+    </clipPath>
+    <style>
+      .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    </style>
+  </defs>
+  <g clip-path="url(#f-clip)">
+    <rect width="1200" height="96" fill="url(#f-bg-d)"/>
+    <rect width="1200" height="3" fill="url(#f-line)"/>
+    <path d="M0 72 Q 300 42, 600 68 T 1200 58 L 1200 96 L 0 96 Z" fill="#14B8A6" fill-opacity="0.1"/>
+    <text x="600" y="54" text-anchor="middle" fill="#CBD5E1" font-size="13.5" font-weight="600" letter-spacing="0.4" class="mono">
+      Himanshu Rattan  <tspan fill="#2DD4BF">·</tspan>  Pune, India  <tspan fill="#38BDF8">·</tspan>  himanshu.rattan01@gmail.com  <tspan fill="#F59E0B">·</tspan>  himanshur-debug.github.io
+    </text>
+  </g>
+</svg>

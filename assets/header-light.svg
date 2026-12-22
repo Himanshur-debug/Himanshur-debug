@@ -1,0 +1,82 @@
+<svg width="1200" height="290" viewBox="0 0 1200 290" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Himanshu Rattan - Associate Software Developer I at Jackson Hewitt, .NET, C++, AWS and Full-Stack Engineer">
+  <defs>
+    <linearGradient id="bg-light" x1="0" y1="0" x2="1200" y2="290" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="55%" stop-color="#F0FDFA"/>
+      <stop offset="100%" stop-color="#EFF6FF"/>
+    </linearGradient>
+    <radialGradient id="glow-teal-l" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(950 70) rotate(135) scale(430 270)">
+      <stop offset="0%" stop-color="#0D9488" stop-opacity="0.16"/>
+      <stop offset="65%" stop-color="#0284C7" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#F8FAFC" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent-line-l" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0D9488"/>
+      <stop offset="50%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <clipPath id="card-clip-l">
+      <rect x="0" y="0" width="1200" height="290" rx="18"/>
+    </clipPath>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.4; transform: scale(0.85); }
+      }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes floatSlow {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-5px); }
+      }
+      .pulse { animation: pulseDot 2.4s ease-in-out infinite; transform-origin: 78px 57px; }
+      .cursor { animation: blink 1.1s step-end infinite; }
+      .float-card { animation: floatSlow 6s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#card-clip-l)">
+    <rect width="1200" height="290" fill="url(#bg-light)"/>
+    <rect width="1200" height="290" fill="url(#glow-teal-l)"/>
+    <rect x="0.75" y="0.75" width="1198.5" height="288.5" rx="17.25" stroke="#CBD5E1" stroke-width="1.5"/>
+
+    <path d="M0 255 Q 320 215, 640 248 T 1200 230" stroke="#0D9488" stroke-opacity="0.18" stroke-width="1.5" fill="none"/>
+    <path d="M0 268 Q 360 235, 720 262 T 1200 246" stroke="#0284C7" stroke-opacity="0.14" stroke-width="1" fill="none"/>
+
+    <rect x="56" y="42" width="430" height="30" rx="15" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <circle class="pulse" cx="78" cy="57" r="4.5" fill="#0D9488"/>
+    <text x="92" y="61" fill="#334155" font-size="12" font-weight="600" letter-spacing="0.4" class="mono">PUNE, INDIA // AWS CERTIFIED CLOUD PRACTITIONER</text>
+
+    <text x="56" y="138" fill="#0F172A" font-size="52" font-weight="800" letter-spacing="-1.2" class="sans">Himanshu Rattan</text>
+    <rect x="56" y="152" width="126" height="4" rx="2" fill="url(#accent-line-l)"/>
+
+    <text x="56" y="192" fill="#1E293B" font-size="20.5" font-weight="600" class="sans">
+      Associate SDE I @ Jackson Hewitt  <tspan fill="#0D9488">·</tspan>  .NET  <tspan fill="#0284C7">·</tspan>  C++  <tspan fill="#D97706">·</tspan>  Full-Stack
+    </text>
+
+    <text x="56" y="228" fill="#475569" font-size="14" class="mono">&gt; 98% latency cuts, 75k+ concurrent PDFs, 1000+ monitored Linux nodes<tspan class="cursor" fill="#0D9488">_</tspan></text>
+    <text x="56" y="252" fill="#64748B" font-size="12.5" class="mono">"code and leave else on git" · @Himanshur-debug</text>
+
+    <g class="float-card">
+      <rect x="724" y="66" width="424" height="178" rx="14" fill="#0F172A" stroke="#334155" stroke-width="1.2"/>
+      <circle cx="748" cy="88" r="5" fill="#F43F5E"/>
+      <circle cx="766" cy="88" r="5" fill="#F59E0B"/>
+      <circle cx="784" cy="88" r="5" fill="#10B981"/>
+      <text x="804" y="92" fill="#94A3B8" font-size="11.5" class="mono">EngineerProfile.cs</text>
+      <line x1="724" y1="106" x2="1148" y2="106" stroke="#1E293B" stroke-width="1"/>
+
+      <text x="744" y="130" fill="#38BDF8" font-size="12.5" class="mono">var <tspan fill="#F8FAFC">himanshu</tspan> <tspan fill="#94A3B8">=</tspan> <tspan fill="#2DD4BF">new</tspan><tspan fill="#94A3B8">()</tspan> {</text>
+      <text x="762" y="152" fill="#94A3B8" font-size="12" class="mono">Role    = <tspan fill="#FCD34D">"SDE I @ Jackson Hewitt"</tspan>,</text>
+      <text x="762" y="173" fill="#94A3B8" font-size="12" class="mono">Backend = <tspan fill="#5EEAD4">".NET Core, Spring, Node"</tspan>,</text>
+      <text x="762" y="194" fill="#94A3B8" font-size="12" class="mono">Systems = <tspan fill="#7DD3FC">"C++, Boost.Asio, Linux"</tspan>,</text>
+      <text x="762" y="215" fill="#94A3B8" font-size="12" class="mono">Cloud   = <tspan fill="#FCA5A5">"AWS, Azure DevOps, SQL"</tspan></text>
+      <text x="744" y="234" fill="#94A3B8" font-size="12.5" class="mono">};</text>
+    </g>
+
+    <rect x="0" y="286" width="1200" height="4" fill="url(#accent-line-l)"/>
+  </g>
+</svg>
