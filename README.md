@@ -202,9 +202,9 @@
   </picture>
   &nbsp;
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Himanshur-debug&layout=compact&hide_border=true&bg_color=0B1926&title_color=2DD4BF&text_color=E2E8F0">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Himanshur-debug&layout=compact&hide_border=true&bg_color=F8FAFC&title_color=0D9488&text_color=1E293B">
-    <img height="175" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Himanshur-debug&layout=compact&hide_border=true&bg_color=0B1926&title_color=2DD4BF&text_color=E2E8F0" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Himanshur-debug&layout=compact&hide=hack&hide_border=true&bg_color=0B1926&title_color=2DD4BF&text_color=E2E8F0">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Himanshur-debug&layout=compact&hide=hack&hide_border=true&bg_color=F8FAFC&title_color=0D9488&text_color=1E293B">
+    <img height="175" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Himanshur-debug&layout=compact&hide=hack&hide_border=true&bg_color=0B1926&title_color=2DD4BF&text_color=E2E8F0" />
   </picture>
 </p>
 
@@ -217,25 +217,23 @@
   </picture>
 </p>
 
-<!-- Contribution Activity Graph -->
+<!-- Self-Hosted Contribution Activity Graph (Auto-Updated Daily via GitHub Actions) -->
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Himanshur-debug&bg_color=0B1926&color=2DD4BF&line=38BDF8&point=F8FAFC&area=true&area_color=14B8A6&hide_border=true&custom_title=Himanshu's%20Contribution%20Graph">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Himanshur-debug&bg_color=F8FAFC&color=0D9488&line=0284C7&point=0F172A&area=true&area_color=14B8A6&hide_border=true&custom_title=Himanshu's%20Contribution%20Graph">
-    <img width="96%" alt="Himanshu's Contribution Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=Himanshur-debug&bg_color=0B1926&color=2DD4BF&line=38BDF8&point=F8FAFC&area=true&area_color=14B8A6&hide_border=true&custom_title=Himanshu's%20Contribution%20Graph" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Himanshur-debug/Himanshur-debug/output/activity-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Himanshur-debug/Himanshur-debug/output/activity-graph-light.svg">
+    <img width="96%" alt="Himanshu's Contribution Activity Graph" src="https://raw.githubusercontent.com/Himanshur-debug/Himanshur-debug/output/activity-graph-dark.svg" />
   </picture>
 </p>
 
-<!--
-  Contribution Snake: Once the "Generate Contribution Snake" GitHub Action runs on `main`,
-  uncomment the block below to display your animated snake graph!
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Himanshur-debug/Himanshur-debug/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Himanshur-debug/Himanshur-debug/output/github-contribution-grid-snake.svg">
-  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/Himanshur-debug/Himanshur-debug/output/github-contribution-grid-snake-dark.svg" />
-</picture>
--->
+<!-- Animated Contribution Snake (Auto-Updated Daily via GitHub Actions) -->
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Himanshur-debug/Himanshur-debug/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Himanshur-debug/Himanshur-debug/output/github-contribution-grid-snake.svg">
+    <img width="96%" alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/Himanshur-debug/Himanshur-debug/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
+</p>
 
 <br/>
 
