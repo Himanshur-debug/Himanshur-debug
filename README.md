@@ -11,7 +11,7 @@
 
 <!-- Animated Typing Headline -->
 <a href="https://himanshur-debug.github.io">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=2DD4BF&center=true&vCenter=true&multiline=false&width=820&height=42&lines=Associate+SDE+I+%40+Jackson+Hewitt+(.NET+Core+%26+Microservices);C%2B%2B+Systems+%26+Linux+Networking+(1%2C000%2B+Concurrent+Clients);Full-Stack+Builder+(Spring+Boot+%C2%B7+React+%C2%B7+Node.js+%C2%B7+AWS);AWS+Certified+Cloud+Practitioner+%7C+AI+Agent+Automation" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=2DD4BF&center=true&vCenter=true&multiline=false&width=840&height=42&lines=Associate+SDE+I+%40+Jackson+Hewitt+(.NET+Core+%26+Microservices);C%2B%2B17+Systems%2C+Qt+Desktop+%26+TLS+Networking+(Boost.Beast+%C2%B7+poll);Full-Stack+%26+Cross-Platform+(Spring+Boot+%C2%B7+React+%C2%B7+Flutter+%C2%B7+AWS);AWS+Certified+Cloud+Practitioner+%7C+Security-First+Engineering" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -40,7 +40,7 @@
 
 | **98%** Latency Cut | **75k+** PDFs Processed | **1,000+** Monitored Nodes | **30+** Production APIs | **AWS Certified** |
 | :---: | :---: | :---: | :---: | :---: |
-| API response trimmed from `6s → ~100ms` via indexing | Multi-threaded concurrent batch engine | C++ / Boost.Asio Linux telemetry system | Microservices & monolithic `.NET` + Spring Boot | Cloud Practitioner · PG-DAC Grade A |
+| API response trimmed from `6s → ~100ms` via indexing | Multi-threaded concurrent batch engine | C++ / Boost.Beast TLS WebSocket & Qt suite | Microservices & monolithic `.NET` + Spring Boot | Cloud Practitioner · PG-DAC Grade A |
 
 </div>
 
@@ -88,24 +88,26 @@
 ### Languages
 <p>
   <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/C%2B%2B17-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++17" />
   <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=0F172A" alt="C" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Java_21-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 21" />
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=0F172A" alt="JavaScript" />
   <img src="https://img.shields.io/badge/SQL-0284C7?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
   <img src="https://img.shields.io/badge/Groovy-4298B8?style=for-the-badge&logo=apachegroovy&logoColor=white" alt="Groovy" />
-  <img src="https://img.shields.io/badge/HTML5_%26_CSS3-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5 & CSS3" />
 </p>
 
 ### .NET, Backend & Systems
 <p>
   <img src="https://img.shields.io/badge/.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET Core" />
   <img src="https://img.shields.io/badge/.NET_Framework-0F172A?style=for-the-badge&logo=dotnet&logoColor=38BDF8" alt=".NET Framework" />
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/Spring_Boot_3-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot 3" />
   <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white" alt="Spring Security" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
-  <img src="https://img.shields.io/badge/Boost.Asio-0D9488?style=for-the-badge&logo=cplusplus&logoColor=white" alt="Boost.Asio" />
+  <img src="https://img.shields.io/badge/Boost.Asio_/_Beast-0D9488?style=for-the-badge&logo=cplusplus&logoColor=white" alt="Boost.Asio & Boost.Beast" />
+  <img src="https://img.shields.io/badge/Qt5_/_Qt6-41CD52?style=for-the-badge&logo=qt&logoColor=white" alt="Qt5 / Qt6" />
+  <img src="https://img.shields.io/badge/OpenSSL-721412?style=for-the-badge&logo=openssl&logoColor=white" alt="OpenSSL" />
   <img src="https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white" alt="CMake" />
 </p>
 
@@ -120,16 +122,16 @@
   <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=0F172A" alt="Firebase" />
 </p>
 
-### Frontend, Testing & Tooling
+### Frontend, Mobile & QA Tooling
 <p>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/React_19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React 19" />
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
+  <img src="https://img.shields.io/badge/Vite_7-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite 7" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
   <img src="https://img.shields.io/badge/Knockout.js-E42E16?style=for-the-badge&logo=javascript&logoColor=white" alt="Knockout.js" />
   <img src="https://img.shields.io/badge/Apache_JMeter-D22128?style=for-the-badge&logo=apachejmeter&logoColor=white" alt="Apache JMeter" />
   <img src="https://img.shields.io/badge/JUnit5-25A162?style=for-the-badge&logo=junit5&logoColor=white" alt="JUnit5" />
-  <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=0F172A" alt="Swagger" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=0F172A" alt="Linux" />
-  <img src="https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white" alt="Visual Studio" />
 </p>
 
 ---
@@ -139,47 +141,47 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Himanshur-debug/Nexus-Events">NexusEvents — Event Management System</a></h3>
-      <p>End-to-end full-stack event booking and hosting platform featuring <strong>30+ stateless REST APIs</strong> with Spring Security &amp; JWT, normalized MySQL schema, RazorPay/Stripe real-time payments, Cloudinary storage, and JUnit validation.</p>
+      <h3><a href="https://github.com/Himanshur-debug/Nexus-Events">NexusEvents — Full-Stack Event Platform</a></h3>
+      <p>Hardened event discovery, ticketing &amp; host studio built with <strong>Spring Boot 3 (Java 21)</strong> and <strong>React 19 + Vite 7</strong>. Features JWT RBAC (Customer, Host Studio, Admin), Stripe PaymentIntents + <code>$0</code> instant tickets with pessimistic locking, Cloudinary galleries, CSV roster exports, and H2 MockMvc tests.</p>
       <p>
-        <code>Spring Boot</code> <code>Java 21</code> <code>React</code> <code>MySQL</code> <code>JWT</code> <code>Cloudinary</code> <code>JUnit</code>
+        <code>Java 21</code> <code>Spring Boot 3</code> <code>React 19</code> <code>TanStack Query</code> <code>MySQL</code> <code>Stripe</code> <code>JWT</code>
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Himanshur-debug/Monitoring-System">SYS-MONITOR — Multi-Client System Monitor</a></h3>
-      <p>Terminal-based Linux client-server network monitor engineered in <strong>C++11 &amp; Boost.Asio</strong> with multithreading, SQL telemetry logging, automated alert flags, and SSL-encrypted HTTP/TCP channels.</p>
+      <h3><a href="https://github.com/Himanshur-debug/Monitoring-System">Monitoring System — C++ / Qt / TLS WebSockets</a></h3>
+      <p>Async TLS WebSocket (<code>wss://</code>) client-server telemetry suite built with <strong>Boost.Beast, OpenSSL &amp; MySQL</strong>. Linux agents read <code>/proc</code> &amp; <code>/sys</code> directly with strict cert verification, paired with dark-themed <strong>Qt5/Qt6</strong> <code>ServerUI</code> (fleet cards, live <code>QtCharts</code>, Data Explorer + CSV) and <code>ClientUI</code>.</p>
       <p>
-        <code>C++11</code> <code>Boost.Asio</code> <code>CMake</code> <code>Multithreading</code> <code>SSL</code> <code>SQL</code> <code>Linux</code>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Himanshur-debug/ChatCLI-SP-">ChatCLI-SP — Socket Programming Chat</a></h3>
-      <p>Real-time peer-to-peer CLI chat application over local networks built from scratch using raw C++ Socket Programming and TCP/IP networking primitives.</p>
-      <p>
-        <code>C++</code> <code>Sockets</code> <code>TCP/IP</code> <code>Networking</code> <code>CLI</code>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Himanshur-debug/Banking_System_CPP">Banking System Engine (C++)</a></h3>
-      <p>Object-oriented C++ console banking engine implementing account lifecycle, transactions, balance tracking, and persistent file storage.</p>
-      <p>
-        <code>C++</code> <code>OOP</code> <code>File I/O</code> <code>Console UI</code>
+        <code>C++</code> <code>Boost.Beast</code> <code>OpenSSL</code> <code>Qt5/Qt6</code> <code>QtCharts</code> <code>MySQL</code> <code>CMake</code>
       </p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Himanshur-debug/Task-Planner">Task-Planner</a> &amp; <a href="https://github.com/Himanshur-debug/ShellPractice">ShellPractice</a></h3>
-      <p>Command-line task tracking utility paired with structured Linux Bash/Shell scripting patterns for developer automation.</p>
+      <h3><a href="https://github.com/Himanshur-debug/ChatCLI-SP-">ChatCLI-SP — Hardened C++17 Chat &amp; TUI</a></h3>
+      <p>Zero-dependency event-driven network chat using non-blocking POSIX <code>poll()</code> and a 6-byte framed protocol. Ships with optional <strong>HMAC-SHA256</strong> challenge-response auth, DoS rate-limiting &amp; Slowloris timeouts, ANSI/BiDi sanitization, a raw-mode alternate-screen <strong>Terminal UI (TUI)</strong>, and ASan/UBSan + NIST/RFC crypto tests.</p>
       <p>
-        <code>Shell</code> <code>Bash</code> <code>Linux</code> <code>CLI</code>
+        <code>C++17</code> <code>POSIX poll()</code> <code>HMAC-SHA256</code> <code>Terminal UI</code> <code>ASan/UBSan</code>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Himanshur-debug/Travel_planner_init">TravelGO 2.0 — Cross-Platform Flutter App</a></h3>
+      <p>Android &amp; iOS travel planner rebuilt in <strong>Flutter 3.50 / Dart 3.14</strong> with Clean Feature-First Architecture, Riverpod, Material 3 animations, and <strong>OWASP MASVS hardening</strong> — salted PBKDF2-HMAC-SHA256 (100k), Keystore/Keychain vault, zero-eval safe calculator, brute-force lockout, multi-currency budgets &amp; native Maps.</p>
+      <p>
+        <code>Flutter</code> <code>Dart</code> <code>Riverpod</code> <code>Material 3</code> <code>OWASP MASVS</code> <code>PBKDF2</code>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Himanshur-debug/Mail_Validator">Mail Validator</a> &amp; <a href="https://github.com/Himanshur-debug/Banking_System_CPP">Banking System (C++)</a></h3>
+      <p>Security-hardened email diagnostics tool (XSS-safe DOM rendering, standalone syntax/typo/disposable-domain checks, <code>AbortController</code> timeouts) alongside an object-oriented C++ banking engine with file persistence.</p>
+      <p>
+        <code>JavaScript</code> <code>XSS-Safe DOM</code> <code>C++</code> <code>OOP</code> <code>File I/O</code>
       </p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://himanshur-debug.github.io">Interactive Developer Portfolio</a></h3>
-      <p>Personal engineering site live on GitHub Pages featuring experience timeline, filterable project breakdowns, dark/light themes, and live GitHub telemetry.</p>
+      <p>Personal engineering site live on GitHub Pages featuring experience timeline, filterable project breakdowns &amp; detail modals, dark/light themes, and live GitHub telemetry.</p>
       <p>
         <code>HTML5</code> <code>CSS3</code> <code>JavaScript</code> <code>GitHub Pages</code>
       </p>
