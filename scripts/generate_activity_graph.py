@@ -19,9 +19,9 @@ from pathlib import Path
 
 
 GRAPHQL_QUERY = """
-query($login: String!) {
+query($login: String!, $from: DateTime!, $to: DateTime!) {
   user(login: $login) {
-    contributionsCollection {
+    contributionsCollection(from: $from, to: $to) {
       contributionCalendar {
         totalContributions
         weeks {
@@ -71,8 +71,19 @@ THEMES = {
 
 
 def fetch_calendar(username: str, token: str) -> dict:
+    # Include up to UTC+14h so IST (UTC+05:30) same-day commits are never cut off
+    now_utc = dt.datetime.now(dt.timezone.utc)
+    to_dt = now_utc + dt.timedelta(hours=14)
+    from_dt = to_dt - dt.timedelta(days=364)
     payload = json.dumps(
-        {"query": GRAPHQL_QUERY, "variables": {"login": username}}
+        {
+            "query": GRAPHQL_QUERY,
+            "variables": {
+                "login": username,
+                "from": from_dt.strftime("%Y-%m-%dT%H:%M:%SZ"),
+                "to": to_dt.strftime("%Y-%m-%dT%H:%M:%SZ"),
+            },
+        }
     ).encode("utf-8")
     req = urllib.request.Request(
         "https://api.github.com/graphql",
