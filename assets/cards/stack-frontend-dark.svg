@@ -1,0 +1,21 @@
+<svg width="440" height="162" viewBox="0 0 440 162" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="FRONTEND, MOBILE &amp; QA tech stack">
+  <defs>
+    <clipPath id="clip-stk-frontend-dark">
+      <rect x="0.75" y="0.75" width="438.5" height="160.5" rx="14"/>
+    </clipPath>
+    
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+  </style>
+
+  </defs>
+  <g clip-path="url(#clip-stk-frontend-dark)">
+    <rect x="0.75" y="0.75" width="438.5" height="160.5" rx="14" fill="#0B1926"/>
+    <rect x="0" y="0" width="440" height="3.5" fill="#34D399"/>
+    <circle cx="24" cy="26" r="4.2" fill="#34D399"/>
+    <text x="36" y="30" fill="#34D399" font-size="12" font-weight="700" letter-spacing="0.8" class="mono">FRONTEND, MOBILE &amp; QA</text>
+    <rect x="18" y="48" width="81" height="28" rx="14" fill="#122A3E" stroke="#1E3A52" stroke-width="1"/><text x="58.5" y="66" text-anchor="middle" fill="#E2E8F0" font-size="11.8" font-weight="600" class="mono">React 19</text><rect x="107" y="48" width="73" height="28" rx="14" fill="#122A3E" stroke="#1E3A52" stroke-width="1"/><text x="143.5" y="66" text-anchor="middle" fill="#E2E8F0" font-size="11.8" font-weight="600" class="mono">Flutter</text><rect x="188" y="48" width="81" height="28" rx="14" fill="#122A3E" stroke="#1E3A52" stroke-width="1"/><text x="228.5" y="66" text-anchor="middle" fill="#E2E8F0" font-size="11.8" font-weight="600" class="mono">Riverpod</text><rect x="277" y="48" width="66" height="28" rx="14" fill="#122A3E" stroke="#1E3A52" stroke-width="1"/><text x="310.0" y="66" text-anchor="middle" fill="#E2E8F0" font-size="11.8" font-weight="600" class="mono">Vite 7</text><rect x="18" y="84" width="81" height="28" rx="14" fill="#122A3E" stroke="#1E3A52" stroke-width="1"/><text x="58.5" y="102" text-anchor="middle" fill="#E2E8F0" font-size="11.8" font-weight="600" class="mono">Tailwind</text><rect x="107" y="84" width="66" height="28" rx="14" fill="#122A3E" stroke="#1E3A52" stroke-width="1"/><text x="140.0" y="102" text-anchor="middle" fill="#E2E8F0" font-size="11.8" font-weight="600" class="mono">JMeter</text><rect x="181" y="84" width="73" height="28" rx="14" fill="#122A3E" stroke="#1E3A52" stroke-width="1"/><text x="217.5" y="102" text-anchor="middle" fill="#E2E8F0" font-size="11.8" font-weight="600" class="mono">JUnit 5</text><rect x="262" y="84" width="96" height="28" rx="14" fill="#122A3E" stroke="#1E3A52" stroke-width="1"/><text x="310.0" y="102" text-anchor="middle" fill="#E2E8F0" font-size="11.8" font-weight="600" class="mono">ASan/UBSan</text><rect x="18" y="120" width="59" height="28" rx="14" fill="#122A3E" stroke="#1E3A52" stroke-width="1"/><text x="47.5" y="138" text-anchor="middle" fill="#E2E8F0" font-size="11.8" font-weight="600" class="mono">Linux</text>
+  </g>
+  <rect x="0.75" y="0.75" width="438.5" height="160.5" rx="14" stroke="#1E3A52" stroke-width="1.3"/>
+</svg>

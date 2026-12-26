@@ -1,0 +1,24 @@
+<svg width="440" height="244" viewBox="0 0 440 244" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Jackson Hewitt — Associate SDE I · Sept 2025 – Present">
+  <defs>
+    <clipPath id="clip-exp-jackson-hewitt-dark">
+      <rect x="0.75" y="0.75" width="438.5" height="242.5" rx="14"/>
+    </clipPath>
+    
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+  </style>
+
+  </defs>
+  <g clip-path="url(#clip-exp-jackson-hewitt-dark)">
+    <rect x="0.75" y="0.75" width="438.5" height="242.5" rx="14" fill="#07111A"/>
+    <rect x="0" y="0" width="5" height="244" fill="#2DD4BF"/>
+    <rect x="26" y="22" width="40" height="40" rx="10" fill="#2DD4BF" fill-opacity="0.15" stroke="#2DD4BF" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="46" y="48" text-anchor="middle" fill="#2DD4BF" font-size="16" font-weight="800" class="sans">JH</text>
+    <text x="78" y="39" fill="#F8FAFC" font-size="18" font-weight="800" class="sans">Jackson Hewitt</text>
+    <text x="78" y="58" fill="#94A3B8" font-size="12" class="mono">Associate SDE I · Sept 2025 – Present</text>
+    <rect x="26" y="78" width="108" height="24" rx="6" fill="#122A3E" stroke="#1E3A52" stroke-width="1"/><text x="80.0" y="94" text-anchor="middle" fill="#2DD4BF" font-size="11" font-weight="700" letter-spacing="0.4" class="mono">-98% LATENCY</text><rect x="142" y="78" width="86" height="24" rx="6" fill="#122A3E" stroke="#1E3A52" stroke-width="1"/><text x="185.0" y="94" text-anchor="middle" fill="#38BDF8" font-size="11" font-weight="700" letter-spacing="0.4" class="mono">75K+ PDFS</text><rect x="236" y="78" width="86" height="24" rx="6" fill="#122A3E" stroke="#1E3A52" stroke-width="1"/><text x="279.0" y="94" text-anchor="middle" fill="#F59E0B" font-size="11" font-weight="700" letter-spacing="0.4" class="mono">AI AGENTS</text>
+    <circle cx="31" cy="124" r="2.6" fill="#2DD4BF"/><text x="42" y="128" fill="#CBD5E1" font-size="12.5" class="sans">Shipped 30+ Web APIs across .NET microservices &amp; monoliths</text><circle cx="31" cy="150" r="2.6" fill="#2DD4BF"/><text x="42" y="154" fill="#CBD5E1" font-size="12.5" class="sans">High-concurrency text scheduling &amp; JMeter perf suites</text><circle cx="31" cy="176" r="2.6" fill="#2DD4BF"/><text x="42" y="180" fill="#CBD5E1" font-size="12.5" class="sans">Decommissioned legacy vendor saving 5% org-wide</text><circle cx="31" cy="202" r="2.6" fill="#2DD4BF"/><text x="42" y="206" fill="#CBD5E1" font-size="12.5" class="sans">Automation tests, code reviews &amp; Agile ceremonies</text>
+  </g>
+  <rect x="0.75" y="0.75" width="438.5" height="242.5" rx="14" stroke="#1E3A52" stroke-width="1.3"/>
+</svg>
