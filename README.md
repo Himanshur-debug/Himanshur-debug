@@ -140,18 +140,17 @@
 
 <div align="center">
 
-<!-- Stats + Top Languages -->
+<!-- Self-Hosted Stats + Top Languages (Auto-Updated Hourly via GitHub Actions) -->
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Himanshur-debug&show_icons=true&hide_border=true&cache_seconds=1800&bg_color=0B1926&title_color=2DD4BF&icon_color=38BDF8&text_color=E2E8F0&ring_color=14B8A6">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Himanshur-debug&show_icons=true&hide_border=true&cache_seconds=1800&bg_color=F8FAFC&title_color=0D9488&icon_color=0284C7&text_color=1E293B&ring_color=0D9488">
-    <img height="175" alt="Himanshu Rattan's GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=Himanshur-debug&show_icons=true&hide_border=true&cache_seconds=1800&bg_color=0B1926&title_color=2DD4BF&icon_color=38BDF8&text_color=E2E8F0&ring_color=14B8A6" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Himanshur-debug/Himanshur-debug/output/stats-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Himanshur-debug/Himanshur-debug/output/stats-light.svg">
+    <img width="430" alt="Himanshu Rattan's GitHub Stats" src="https://raw.githubusercontent.com/Himanshur-debug/Himanshur-debug/output/stats-dark.svg" />
   </picture>
-  &nbsp;
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Himanshur-debug&layout=compact&hide=hack&hide_border=true&cache_seconds=1800&bg_color=0B1926&title_color=2DD4BF&text_color=E2E8F0">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Himanshur-debug&layout=compact&hide=hack&hide_border=true&cache_seconds=1800&bg_color=F8FAFC&title_color=0D9488&text_color=1E293B">
-    <img height="175" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Himanshur-debug&layout=compact&hide=hack&hide_border=true&cache_seconds=1800&bg_color=0B1926&title_color=2DD4BF&text_color=E2E8F0" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Himanshur-debug/Himanshur-debug/output/top-langs-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Himanshur-debug/Himanshur-debug/output/top-langs-light.svg">
+    <img width="430" alt="Most Used Languages" src="https://raw.githubusercontent.com/Himanshur-debug/Himanshur-debug/output/top-langs-dark.svg" />
   </picture>
 </p>
 
