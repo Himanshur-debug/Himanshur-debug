@@ -1,33 +1,17 @@
 <div align="center">
 
-<!-- Adaptive Animated Hero Banner -->
+<!-- Adaptive Hero Banner -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
-  <img alt="Himanshu Rattan — Associate Software Developer I @ Jackson Hewitt | .NET, C++, AWS & Full-Stack" src="./assets/header-dark.svg" width="100%">
+  <img alt="Himanshu Rattan — Associate Software Developer I @ Jackson Hewitt | .NET, C++17, Full-Stack & AWS" src="./assets/header-dark.svg" width="864">
 </picture>
 
-<br/>
-
-<!-- Animated Typing Headline -->
-<a href="https://himanshur-debug.github.io">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=2DD4BF&center=true&vCenter=true&multiline=false&width=840&height=42&lines=Associate+SDE+I+%40+Jackson+Hewitt+(.NET+Core+%26+Microservices);C%2B%2B17+Systems%2C+Qt+Desktop+%26+TLS+Networking+(Boost.Beast+%C2%B7+poll);Full-Stack+%26+Cross-Platform+(Spring+Boot+%C2%B7+React+%C2%B7+Flutter+%C2%B7+AWS);AWS+Certified+Cloud+Practitioner+%7C+Security-First+Engineering" alt="Typing SVG" />
-</a>
-
-<br/>
-
-<!-- Direct Connect & Action Badges -->
-<p>
-  <a href="https://himanshur-debug.github.io" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-himanshur--debug.github.io-0D9488?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/himanshurattan/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-himanshurattan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:himanshu.rattan01@gmail.com">
-    <img src="https://img.shields.io/badge/Email-himanshu.rattan01%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <img src="https://img.shields.io/github/followers/Himanshur-debug?label=Followers&style=for-the-badge&color=0EA5E9&labelColor=0F172A&logo=github&logoColor=white" alt="GitHub Followers" />
+<p align="center">
+  <a href="https://himanshur-debug.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/link-portfolio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/link-portfolio-light.svg"><img width="208" alt="Portfolio — himanshur-debug.github.io" src="./assets/cards/link-portfolio-dark.svg" /></picture></a>
+  <a href="https://www.linkedin.com/in/himanshurattan/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/link-linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/link-linkedin-light.svg"><img width="208" alt="LinkedIn — /in/himanshurattan" src="./assets/cards/link-linkedin-dark.svg" /></picture></a>
+  <a href="mailto:himanshu.rattan01@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/link-email-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/link-email-light.svg"><img width="208" alt="Email — himanshu.rattan01@gmail.com" src="./assets/cards/link-email-dark.svg" /></picture></a>
+  <a href="https://github.com/Himanshur-debug?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/link-repos-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/link-repos-light.svg"><img width="208" alt="GitHub Repositories — 15+ public repos" src="./assets/cards/link-repos-dark.svg" /></picture></a>
 </p>
 
 </div>

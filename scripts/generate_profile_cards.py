@@ -257,9 +257,131 @@ def render_project_card(
 """
 
 
+def render_hero_banner(theme: str) -> str:
+    t = THEMES[theme]
+    w, h = 880, 232
+    code_bg = "#07111A" if theme == "dark" else "#0F172A"
+    code_border = "#1E3A52" if theme == "dark" else "#334155"
+    return f"""<svg width="{w}" height="{h}" viewBox="0 0 {w} {h}" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Himanshu Rattan — Associate Software Developer I at Jackson Hewitt | .NET, C++17, Full-Stack &amp; AWS">
+  <defs>
+    <linearGradient id="hero-bar-{theme}" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="{t['teal']}"/>
+      <stop offset="50%" stop-color="{t['sky']}"/>
+      <stop offset="100%" stop-color="{t['amber']}"/>
+    </linearGradient>
+    <clipPath id="clip-hero-{theme}">
+      <rect x="0.75" y="0.75" width="{w - 1.5}" height="{h - 1.5}" rx="14"/>
+    </clipPath>
+    <style>
+      .sans {{ font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }}
+      .mono {{ font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }}
+      @keyframes pulseDot {{
+        0%, 100% {{ opacity: 1; }}
+        50% {{ opacity: 0.35; }}
+      }}
+      @keyframes blink {{
+        0%, 49% {{ opacity: 1; }}
+        50%, 100% {{ opacity: 0; }}
+      }}
+      .pulse {{ animation: pulseDot 2.4s ease-in-out infinite; }}
+      .cursor {{ animation: blink 1.1s step-end infinite; }}
+    </style>
+  </defs>
+
+  <g clip-path="url(#clip-hero-{theme})">
+    <rect x="0.75" y="0.75" width="{w - 1.5}" height="{h - 1.5}" rx="14" fill="{t['bg']}"/>
+    <rect x="0" y="0" width="{w}" height="4" fill="url(#hero-bar-{theme})"/>
+
+    <!-- Top status label -->
+    <circle class="pulse" cx="34" cy="36" r="4.2" fill="{t['teal']}"/>
+    <text x="46" y="40" fill="{t['teal']}" font-size="11.5" font-weight="700" letter-spacing="0.8" class="mono">PUNE, INDIA  ·  AWS CERTIFIED CLOUD PRACTITIONER</text>
+
+    <!-- Main Name & Role -->
+    <text x="30" y="92" fill="{t['text']}" font-size="38" font-weight="800" letter-spacing="-0.8" class="sans">Himanshu Rattan</text>
+    <text x="30" y="122" fill="{t['sub']}" font-size="15.5" font-weight="600" class="sans">Associate SDE I @ Jackson Hewitt</text>
+
+    <!-- Core tracks pills -->
+    <rect x="30" y="138" width="84" height="24" rx="12" fill="{t['pill_bg']}" stroke="{t['pill_border']}" stroke-width="1"/>
+    <text x="72" y="154" text-anchor="middle" fill="{t['teal']}" font-size="11.2" font-weight="700" class="mono">.NET Core</text>
+
+    <rect x="122" y="138" width="66" height="24" rx="12" fill="{t['pill_bg']}" stroke="{t['pill_border']}" stroke-width="1"/>
+    <text x="155" y="154" text-anchor="middle" fill="{t['sky']}" font-size="11.2" font-weight="700" class="mono">C++17</text>
+
+    <rect x="196" y="138" width="96" height="24" rx="12" fill="{t['pill_bg']}" stroke="{t['pill_border']}" stroke-width="1"/>
+    <text x="244" y="154" text-anchor="middle" fill="{t['blue']}" font-size="11.2" font-weight="700" class="mono">Full-Stack</text>
+
+    <rect x="300" y="138" width="76" height="24" rx="12" fill="{t['pill_bg']}" stroke="{t['pill_border']}" stroke-width="1"/>
+    <text x="338" y="154" text-anchor="middle" fill="{t['cyan']}" font-size="11.2" font-weight="700" class="mono">Flutter</text>
+
+    <rect x="384" y="138" width="56" height="24" rx="12" fill="{t['pill_bg']}" stroke="{t['pill_border']}" stroke-width="1"/>
+    <text x="412" y="154" text-anchor="middle" fill="{t['amber']}" font-size="11.2" font-weight="700" class="mono">AWS</text>
+
+    <!-- Motto line -->
+    <text x="30" y="196" fill="{t['muted']}" font-size="12.5" class="mono">&gt; "code and leave else on git" · @Himanshur-debug<tspan class="cursor" fill="{t['teal']}">_</tspan></text>
+
+    <!-- Right-hand EngineerProfile.cs card -->
+    <rect x="524" y="28" width="328" height="176" rx="12" fill="{code_bg}" stroke="{code_border}" stroke-width="1.2"/>
+    <circle cx="546" cy="48" r="4.5" fill="#F43F5E"/>
+    <circle cx="562" cy="48" r="4.5" fill="#F59E0B"/>
+    <circle cx="578" cy="48" r="4.5" fill="#10B981"/>
+    <text x="596" y="52" fill="#94A3B8" font-size="11" class="mono">EngineerProfile.cs</text>
+    <line x1="524" y1="64" x2="852" y2="64" stroke="{code_border}" stroke-width="1"/>
+
+    <text x="542" y="88" fill="#38BDF8" font-size="11.8" class="mono">var <tspan fill="#F8FAFC">dev</tspan> <tspan fill="#94A3B8">=</tspan> <tspan fill="#2DD4BF">new</tspan><tspan fill="#94A3B8">()</tspan> {{</text>
+    <text x="556" y="109" fill="#94A3B8" font-size="11.3" class="mono">Role    = <tspan fill="#FCD34D">"SDE I @ Jackson Hewitt"</tspan>,</text>
+    <text x="556" y="130" fill="#94A3B8" font-size="11.3" class="mono">Backend = <tspan fill="#5EEAD4">".NET Core · Spring · Node"</tspan>,</text>
+    <text x="556" y="151" fill="#94A3B8" font-size="11.3" class="mono">Systems = <tspan fill="#7DD3FC">"C++17 · Qt6 · Boost.Beast"</tspan>,</text>
+    <text x="556" y="172" fill="#94A3B8" font-size="11.3" class="mono">Apps    = <tspan fill="#FCA5A5">"React 19 · Flutter · AWS"</tspan></text>
+    <text x="542" y="192" fill="#94A3B8" font-size="11.8" class="mono">}};</text>
+  </g>
+  <rect x="0.75" y="0.75" width="{w - 1.5}" height="{h - 1.5}" rx="14" stroke="{t['border']}" stroke-width="1.3"/>
+</svg>
+"""
+
+
+def render_connect_card(
+    theme: str,
+    key: str,
+    badge: str,
+    title: str,
+    subtitle: str,
+    color_key: str,
+) -> str:
+    t = THEMES[theme]
+    c = t[color_key]
+    w, h = 212, 68
+    return f"""<svg width="{w}" height="{h}" viewBox="0 0 {w} {h}" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="{esc(title)} — {esc(subtitle)}">
+  <defs>
+    <clipPath id="clip-lnk-{key}-{theme}">
+      <rect x="0.75" y="0.75" width="{w - 1.5}" height="{h - 1.5}" rx="12"/>
+    </clipPath>
+    {SVG_STYLE}
+  </defs>
+  <g clip-path="url(#clip-lnk-{key}-{theme})">
+    <rect x="0.75" y="0.75" width="{w - 1.5}" height="{h - 1.5}" rx="12" fill="{t['bg']}"/>
+    <rect x="0" y="0" width="{w}" height="3.5" fill="{c}"/>
+    <rect x="12" y="18" width="32" height="32" rx="8" fill="{c}" fill-opacity="0.15" stroke="{c}" stroke-opacity="0.5" stroke-width="1.1"/>
+    <text x="28" y="39" text-anchor="middle" fill="{c}" font-size="13" font-weight="800" class="mono">{esc(badge)}</text>
+    <text x="52" y="33" fill="{t['text']}" font-size="13.8" font-weight="800" class="sans">{esc(title)}</text>
+    <text x="198" y="33" text-anchor="end" fill="{t['muted']}" font-size="13" font-weight="700" class="sans">↗</text>
+    <text x="52" y="49" fill="{t['muted']}" font-size="9.6" class="mono">{esc(subtitle)}</text>
+  </g>
+  <rect x="0.75" y="0.75" width="{w - 1.5}" height="{h - 1.5}" rx="12" stroke="{t['border']}" stroke-width="1.3"/>
+</svg>
+"""
+
+
 def main() -> int:
-    out = Path(__file__).resolve().parent.parent / "assets" / "cards"
+    assets_root = Path(__file__).resolve().parent.parent / "assets"
+    out = assets_root / "cards"
     out.mkdir(parents=True, exist_ok=True)
+
+    connects = [
+        ("portfolio", "{}", "Portfolio", "himanshur-debug.github.io", "teal"),
+        ("linkedin", "in", "LinkedIn", "/in/himanshurattan", "sky"),
+        ("email", "@", "Email", "himanshu.rattan01", "amber"),
+        ("repos", "</>", "Repositories", "15+ public repos", "emerald"),
+    ]
 
     impacts = [
         ("latency", "98%", "Latency Cut", "6s → ~100ms API", "indexing & JMeter", "teal"),
@@ -372,6 +494,15 @@ def main() -> int:
 
     generated = []
     for theme in ("dark", "light"):
+        hp = assets_root / f"header-{theme}.svg"
+        hp.write_text(render_hero_banner(theme), encoding="utf-8")
+        generated.append(hp)
+
+        for key, badge, title, sub, ck in connects:
+            p = out / f"link-{key}-{theme}.svg"
+            p.write_text(render_connect_card(theme, key, badge, title, sub, ck), encoding="utf-8")
+            generated.append(p)
+
         for key, val, lbl, s1, s2, ck in impacts:
             p = out / f"impact-{key}-{theme}.svg"
             p.write_text(render_impact_card(theme, key, val, lbl, s1, s2, ck), encoding="utf-8")
@@ -400,9 +531,10 @@ def main() -> int:
     for svg_path in generated:
         ET.parse(svg_path)
 
-    print(f"Generated and XML-validated {len(generated)} SVG cards in {out}")
+    print(f"Generated and XML-validated {len(generated)} SVGs")
     return 0
 
 
 if __name__ == "__main__":
     raise SystemExit(main())
+
