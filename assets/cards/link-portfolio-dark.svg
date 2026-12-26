@@ -1,23 +1,23 @@
-<svg width="212" height="68" viewBox="0 0 212 68" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Portfolio — himanshur-debug.github.io">
+<svg width="430" height="66" viewBox="0 0 430 66" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Portfolio — himanshur-debug.github.io">
+  <title>Portfolio — himanshur-debug.github.io</title>
   <defs>
     <clipPath id="clip-lnk-portfolio-dark">
-      <rect x="0.75" y="0.75" width="210.5" height="66.5" rx="12"/>
+      <rect x="0.75" y="0.75" width="428.5" height="64.5" rx="12"/>
     </clipPath>
     
-  <style>
-    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
-    .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
-  </style>
-
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    </style>
   </defs>
   <g clip-path="url(#clip-lnk-portfolio-dark)">
-    <rect x="0.75" y="0.75" width="210.5" height="66.5" rx="12" fill="#0B1926"/>
-    <rect x="0" y="0" width="212" height="3.5" fill="#2DD4BF"/>
-    <rect x="12" y="18" width="32" height="32" rx="8" fill="#2DD4BF" fill-opacity="0.15" stroke="#2DD4BF" stroke-opacity="0.5" stroke-width="1.1"/>
-    <text x="28" y="39" text-anchor="middle" fill="#2DD4BF" font-size="13" font-weight="800" class="mono">{}</text>
-    <text x="52" y="33" fill="#F8FAFC" font-size="13.8" font-weight="800" class="sans">Portfolio</text>
-    <text x="198" y="33" text-anchor="end" fill="#94A3B8" font-size="13" font-weight="700" class="sans">↗</text>
-    <text x="52" y="49" fill="#94A3B8" font-size="9.6" class="mono">himanshur-debug.github.io</text>
+    <rect x="0.75" y="0.75" width="428.5" height="64.5" rx="12" fill="#0B1926"/>
+    <rect x="0" y="0" width="430" height="3.5" fill="#2DD4BF"/>
+    <rect x="16" y="16" width="36" height="36" rx="9" fill="#2DD4BF" fill-opacity="0.15" stroke="#2DD4BF" stroke-opacity="0.45" stroke-width="1.1"/>
+    <text x="34" y="39" text-anchor="middle" fill="#2DD4BF" font-size="13.5" font-weight="800" class="mono">{}</text>
+    <text x="66" y="32" fill="#F8FAFC" font-size="14.5" font-weight="800" class="sans">Portfolio</text>
+    <text x="410" y="38" text-anchor="end" fill="#94A3B8" font-size="15" font-weight="700" class="sans">↗</text>
+    <text x="66" y="50" fill="#94A3B8" font-size="12" class="mono">himanshur-debug.github.io</text>
   </g>
-  <rect x="0.75" y="0.75" width="210.5" height="66.5" rx="12" stroke="#1E3A52" stroke-width="1.3"/>
+  <rect x="0.75" y="0.75" width="428.5" height="64.5" rx="12" stroke="#1E3A52" stroke-width="1.3"/>
 </svg>

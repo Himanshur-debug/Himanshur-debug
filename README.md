@@ -1,20 +1,27 @@
-<div align="center">
-
-<!-- Adaptive Hero Banner -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
-  <img alt="Himanshu Rattan — Associate Software Developer I @ Jackson Hewitt | .NET, C++17, Full-Stack & AWS" src="./assets/header-dark.svg" width="864">
-</picture>
-
+<!-- Adaptive Split Hero (2 x 430px = 864px desktop; stacks full-width on mobile) -->
 <p align="center">
-  <a href="https://himanshur-debug.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/link-portfolio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/link-portfolio-light.svg"><img width="208" alt="Portfolio — himanshur-debug.github.io" src="./assets/cards/link-portfolio-dark.svg" /></picture></a>
-  <a href="https://www.linkedin.com/in/himanshurattan/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/link-linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/link-linkedin-light.svg"><img width="208" alt="LinkedIn — /in/himanshurattan" src="./assets/cards/link-linkedin-dark.svg" /></picture></a>
-  <a href="mailto:himanshu.rattan01@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/link-email-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/link-email-light.svg"><img width="208" alt="Email — himanshu.rattan01@gmail.com" src="./assets/cards/link-email-dark.svg" /></picture></a>
-  <a href="https://github.com/Himanshur-debug?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/link-repos-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/link-repos-light.svg"><img width="208" alt="GitHub Repositories — 15+ public repos" src="./assets/cards/link-repos-dark.svg" /></picture></a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-identity-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/header-identity-light.svg">
+    <img width="430" alt="Himanshu Rattan — Associate Software Developer I at Jackson Hewitt (.NET Core, C++17, Full-Stack, Flutter, AWS)" src="./assets/header-identity-dark.svg" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-code-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/header-code-light.svg">
+    <img width="430" alt="EngineerProfile.cs — .NET Core, Spring Boot, Node.js, C++17, Qt6, Boost.Beast, React 19, Flutter, AWS" src="./assets/header-code-dark.svg" />
+  </picture>
 </p>
 
-</div>
+<!-- Direct Connect Cards (2 x 2 = 864px desktop, full email & URLs legible on mobile) -->
+<p align="center">
+  <a href="https://himanshur-debug.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/link-portfolio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/link-portfolio-light.svg"><img width="430" alt="Portfolio — himanshur-debug.github.io" src="./assets/cards/link-portfolio-dark.svg" /></picture></a>
+  <a href="https://www.linkedin.com/in/himanshurattan/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/link-linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/link-linkedin-light.svg"><img width="430" alt="LinkedIn — linkedin.com/in/himanshurattan" src="./assets/cards/link-linkedin-dark.svg" /></picture></a>
+</p>
+
+<p align="center">
+  <a href="mailto:himanshu.rattan01@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/link-email-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/link-email-light.svg"><img width="430" alt="Email — himanshu.rattan01@gmail.com" src="./assets/cards/link-email-dark.svg" /></picture></a>
+  <a href="https://github.com/Himanshur-debug?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/link-repos-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/link-repos-light.svg"><img width="430" alt="GitHub Repositories — 15+ public repositories" src="./assets/cards/link-repos-dark.svg" /></picture></a>
+</p>
 
 ---
 
@@ -24,27 +31,22 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/impact-latency-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/cards/impact-latency-light.svg">
-    <img width="166" alt="98% Latency Cut — 6s to ~100ms via indexing and JMeter" src="./assets/cards/impact-latency-dark.svg" />
+    <img width="213" alt="98% Latency Cut — 6s to ~100ms API indexing and JMeter" src="./assets/cards/impact-latency-dark.svg" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/impact-pdfs-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/cards/impact-pdfs-light.svg">
-    <img width="166" alt="75k+ PDFs Processed — Multi-threaded batch engine" src="./assets/cards/impact-pdfs-dark.svg" />
+    <img width="213" alt="75k+ PDFs Processed — Multi-threaded batch engine" src="./assets/cards/impact-pdfs-dark.svg" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/impact-nodes-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/cards/impact-nodes-light.svg">
-    <img width="166" alt="1,000+ Monitored Nodes — C++ Boost.Beast and Qt6 telemetry" src="./assets/cards/impact-nodes-dark.svg" />
+    <img width="213" alt="1,000+ Monitored Nodes — C++ Boost.Beast and Qt6 telemetry" src="./assets/cards/impact-nodes-dark.svg" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/impact-apis-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/cards/impact-apis-light.svg">
-    <img width="166" alt="30+ Production APIs — .NET Core and Spring Boot 3" src="./assets/cards/impact-apis-dark.svg" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/impact-aws-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/cards/impact-aws-light.svg">
-    <img width="166" alt="AWS Cloud Certified — Practitioner and PG-DAC Grade A" src="./assets/cards/impact-aws-dark.svg" />
+    <img width="213" alt="30+ Production APIs — .NET Core and Spring Boot 3" src="./assets/cards/impact-apis-dark.svg" />
   </picture>
 </p>
 
@@ -56,12 +58,12 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/exp-jackson-hewitt-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/cards/exp-jackson-hewitt-light.svg">
-    <img width="428" alt="Jackson Hewitt — Associate SDE I (Sept 2025 – Present)" src="./assets/cards/exp-jackson-hewitt-dark.svg" />
+    <img width="430" alt="Jackson Hewitt — Associate SDE I (Sep 2025 – Present): 30+ .NET APIs, 98% latency cut, 75k+ multi-threaded PDFs, internal AI agents, 5% vendor savings" src="./assets/cards/exp-jackson-hewitt-dark.svg" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/exp-incedo-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/cards/exp-incedo-light.svg">
-    <img width="428" alt="Incedo Inc. — Software Engineer (Jan – Sep 2024)" src="./assets/cards/exp-incedo-dark.svg" />
+    <img width="430" alt="Incedo Inc. — Software Engineer (Jan – Sep 2024): 1,000+ client Linux C++ Network Monitor, 30% faster response, 20% Linux optimization, 2x MySQL tuning" src="./assets/cards/exp-incedo-dark.svg" />
   </picture>
 </p>
 
@@ -69,17 +71,17 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/cred-cdac-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/cards/cred-cdac-light.svg">
-    <img width="280" alt="C-DAC Pune — PG-DAC Grade A" src="./assets/cards/cred-cdac-dark.svg" />
+    <img width="285" alt="C-DAC Pune — PG-DAC Grade A (Feb – Aug 2025)" src="./assets/cards/cred-cdac-dark.svg" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/cred-cu-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/cards/cred-cu-light.svg">
-    <img width="280" alt="Chandigarh University — B.E. Computer Science" src="./assets/cards/cred-cu-dark.svg" />
+    <img width="285" alt="Chandigarh University — B.E. Computer Science (2019 – 2023)" src="./assets/cards/cred-cu-dark.svg" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/cred-certs-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/cards/cred-certs-light.svg">
-    <img width="280" alt="AWS Certified Cloud Practitioner & NPTEL OS Fundamentals" src="./assets/cards/cred-certs-dark.svg" />
+    <img width="285" alt="Certifications — AWS Certified Cloud Practitioner and NPTEL Operating System Fundamentals" src="./assets/cards/cred-certs-dark.svg" />
   </picture>
 </p>
 
@@ -91,12 +93,12 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/stack-languages-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/cards/stack-languages-light.svg">
-    <img width="428" alt="Languages — C#, C++17, C, Java 21, Dart, JavaScript, SQL, Groovy" src="./assets/cards/stack-languages-dark.svg" />
+    <img width="430" alt="Languages — C#, C++17, C, Java 21, Dart, JavaScript, SQL, Groovy" src="./assets/cards/stack-languages-dark.svg" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/stack-backend-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/cards/stack-backend-light.svg">
-    <img width="428" alt=".NET, Backend & Systems — .NET Core, .NET Framework, Spring Boot 3, Node.js, Boost.Beast, Qt5/Qt6, OpenSSL, CMake" src="./assets/cards/stack-backend-dark.svg" />
+    <img width="430" alt=".NET, Backend & Systems — .NET Core, .NET, Spring Boot 3, Node.js, Boost.Beast, Qt6, OpenSSL, CMake" src="./assets/cards/stack-backend-dark.svg" />
   </picture>
 </p>
 
@@ -104,12 +106,12 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/stack-cloud-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/cards/stack-cloud-light.svg">
-    <img width="428" alt="Cloud, Data & Observability — AWS, DynamoDB, Azure DevOps, Splunk, MySQL, MongoDB, SQL Server" src="./assets/cards/stack-cloud-dark.svg" />
+    <img width="430" alt="Cloud & Data — AWS, Lambda, EC2/S3, SQS, DynamoDB, Azure DevOps, Splunk, MySQL, MongoDB" src="./assets/cards/stack-cloud-dark.svg" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/stack-frontend-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/cards/stack-frontend-light.svg">
-    <img width="428" alt="Frontend, Mobile & QA — React 19, Flutter, Riverpod, Vite 7, Tailwind, JMeter, JUnit 5, ASan/UBSan, Linux" src="./assets/cards/stack-frontend-dark.svg" />
+    <img width="430" alt="Frontend, Mobile & QA — React 19, Flutter, Riverpod, Vite 7, Tailwind, JMeter, JUnit 5, ASan/UBSan" src="./assets/cards/stack-frontend-dark.svg" />
   </picture>
 </p>
 
@@ -118,18 +120,18 @@
 ## Featured Projects
 
 <p align="center">
-  <a href="https://github.com/Himanshur-debug/Nexus-Events"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/proj-nexusevents-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/proj-nexusevents-light.svg"><img width="428" alt="NexusEvents — Full-Stack Event Platform" src="./assets/cards/proj-nexusevents-dark.svg" /></picture></a>&nbsp;
-  <a href="https://github.com/Himanshur-debug/Monitoring-System"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/proj-monitoring-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/proj-monitoring-light.svg"><img width="428" alt="Monitoring System — C++ / Qt / TLS WebSockets" src="./assets/cards/proj-monitoring-dark.svg" /></picture></a>
+  <a href="https://github.com/Himanshur-debug/Nexus-Events"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/proj-nexusevents-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/proj-nexusevents-light.svg"><img width="430" alt="NexusEvents — Full-Stack Event Platform (Spring Boot 3, Java 21, React 19, Stripe, MySQL)" src="./assets/cards/proj-nexusevents-dark.svg" /></picture></a>
+  <a href="https://github.com/Himanshur-debug/Monitoring-System"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/proj-monitoring-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/proj-monitoring-light.svg"><img width="430" alt="Monitoring System — C++ / Qt6 / TLS WebSockets telemetry suite (Boost.Beast, OpenSSL, MySQL)" src="./assets/cards/proj-monitoring-dark.svg" /></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Himanshur-debug/ChatCLI-SP-"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/proj-chatcli-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/proj-chatcli-light.svg"><img width="428" alt="ChatCLI-SP — Hardened C++17 Chat & TUI" src="./assets/cards/proj-chatcli-dark.svg" /></picture></a>&nbsp;
-  <a href="https://github.com/Himanshur-debug/Travel_planner_init"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/proj-travelgo-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/proj-travelgo-light.svg"><img width="428" alt="TravelGO 2.0 — Cross-Platform Flutter App" src="./assets/cards/proj-travelgo-dark.svg" /></picture></a>
+  <a href="https://github.com/Himanshur-debug/ChatCLI-SP-"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/proj-chatcli-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/proj-chatcli-light.svg"><img width="430" alt="ChatCLI-SP — Hardened C++17 non-blocking poll() LAN chat with HMAC-SHA256 and Terminal UI" src="./assets/cards/proj-chatcli-dark.svg" /></picture></a>
+  <a href="https://github.com/Himanshur-debug/Travel_planner_init"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/proj-travelgo-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/proj-travelgo-light.svg"><img width="430" alt="TravelGO 2.0 — Cross-Platform Flutter & Dart travel planner with Riverpod and OWASP MASVS security" src="./assets/cards/proj-travelgo-dark.svg" /></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Himanshur-debug/Mail_Validator"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/proj-mail-banking-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/proj-mail-banking-light.svg"><img width="428" alt="Mail Validator & Banking System C++" src="./assets/cards/proj-mail-banking-dark.svg" /></picture></a>&nbsp;
-  <a href="https://himanshur-debug.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/proj-portfolio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/proj-portfolio-light.svg"><img width="428" alt="himanshur-debug.github.io — Live Portfolio" src="./assets/cards/proj-portfolio-dark.svg" /></picture></a>
+  <a href="https://github.com/Himanshur-debug/Mail_Validator"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/proj-mail-validator-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/proj-mail-validator-light.svg"><img width="430" alt="Mail Validator — Security-hardened email diagnostics with XSS-safe DOM and AbortController timeouts" src="./assets/cards/proj-mail-validator-dark.svg" /></picture></a>
+  <a href="https://github.com/Himanshur-debug/Banking_System_CPP"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/proj-banking-cpp-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/proj-banking-cpp-light.svg"><img width="430" alt="Banking System (C++) — Object-oriented C++ console banking engine with file persistence" src="./assets/cards/proj-banking-cpp-dark.svg" /></picture></a>
 </p>
 
 ---

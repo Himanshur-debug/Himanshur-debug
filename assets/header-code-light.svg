@@ -1,0 +1,33 @@
+<svg width="430" height="218" viewBox="0 0 430 218" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="EngineerProfile.cs — .NET Core, Spring Boot, Node, C++17, Qt6, Boost.Beast, React 19, Flutter, AWS">
+  <title>EngineerProfile.cs — .NET Core, Spring Boot, Node, C++17, Qt6, Boost.Beast, React 19, Flutter, AWS</title>
+  <defs>
+    <clipPath id="clip-hero-code-light">
+      <rect x="0.75" y="0.75" width="428.5" height="216.5" rx="14"/>
+    </clipPath>
+    <linearGradient id="hero-code-bar-light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="55%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    </style>
+  </defs>
+  <g clip-path="url(#clip-hero-code-light)">
+    <rect x="0.75" y="0.75" width="428.5" height="216.5" rx="14" fill="#FFFFFF"/>
+    <rect x="0" y="0" width="430" height="3.5" fill="url(#hero-code-bar-light)"/>
+    <circle cx="24" cy="27" r="4.5" fill="#F43F5E"/>
+    <circle cx="40" cy="27" r="4.5" fill="#F59E0B"/>
+    <circle cx="56" cy="27" r="4.5" fill="#10B981"/>
+    <text x="74" y="31" fill="#475569" font-size="11.5" font-weight="600" class="mono">EngineerProfile.cs</text>
+    <line x1="0" y1="45" x2="430" y2="45" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="22" y="75" fill="#0369A1" font-size="12.5" font-weight="600" class="mono">EngineerProfile <tspan fill="#0F172A">dev</tspan> <tspan fill="#475569">=</tspan> <tspan fill="#0F766E">new</tspan><tspan fill="#475569">()</tspan> {</text>
+    <text x="38" y="101" fill="#475569" font-size="12" class="mono">Role    = <tspan fill="#9A3412">"SDE I @ Jackson Hewitt"</tspan>,</text>
+    <text x="38" y="125" fill="#475569" font-size="12" class="mono">Backend = <tspan fill="#0F766E">".NET Core · Spring · Node"</tspan>,</text>
+    <text x="38" y="149" fill="#475569" font-size="12" class="mono">Systems = <tspan fill="#0369A1">"C++17 · Qt6 · Boost.Beast"</tspan>,</text>
+    <text x="38" y="173" fill="#475569" font-size="12" class="mono">Apps    = <tspan fill="#047857">"React 19 · Flutter · AWS"</tspan></text>
+    <text x="22" y="197" fill="#475569" font-size="12.5" class="mono">};</text>
+  </g>
+  <rect x="0.75" y="0.75" width="428.5" height="216.5" rx="14" stroke="#CBD5E1" stroke-width="1.3"/>
+</svg>

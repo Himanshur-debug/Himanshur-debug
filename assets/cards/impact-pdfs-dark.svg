@@ -1,22 +1,22 @@
-<svg width="186" height="122" viewBox="0 0 186 122" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="75k+ PDFs Processed">
+<svg width="213" height="122" viewBox="0 0 213 122" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="75k+ PDFs Processed — Multi-threaded batch engine">
+  <title>75k+ PDFs Processed — Multi-threaded batch engine</title>
   <defs>
     <clipPath id="clip-imp-pdfs-dark">
-      <rect x="0.75" y="0.75" width="184.5" height="120.5" rx="12"/>
+      <rect x="0.75" y="0.75" width="211.5" height="120.5" rx="12"/>
     </clipPath>
     
-  <style>
-    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
-    .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
-  </style>
-
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    </style>
   </defs>
   <g clip-path="url(#clip-imp-pdfs-dark)">
-    <rect x="0.75" y="0.75" width="184.5" height="120.5" rx="12" fill="#0B1926"/>
-    <rect x="0" y="0" width="186" height="4" fill="#38BDF8"/>
-    <text x="16" y="44" fill="#F8FAFC" font-size="27" font-weight="800" letter-spacing="-0.6" class="sans">75k+</text>
-    <text x="16" y="68" fill="#38BDF8" font-size="13.5" font-weight="700" class="sans">PDFs Processed</text>
-    <text x="16" y="90" fill="#94A3B8" font-size="11.5" class="mono">Multi-threaded</text>
-    <text x="16" y="106" fill="#94A3B8" font-size="11.5" class="mono">batch engine</text>
+    <rect x="0.75" y="0.75" width="211.5" height="120.5" rx="12" fill="#0B1926"/>
+    <rect x="0" y="0" width="213" height="3.5" fill="#38BDF8"/>
+    <text x="16" y="45" fill="#F8FAFC" font-size="28" font-weight="800" letter-spacing="-0.6" class="sans">75k+</text>
+    <text x="16" y="69" fill="#38BDF8" font-size="13.5" font-weight="700" class="sans">PDFs Processed</text>
+    <text x="16" y="91" fill="#94A3B8" font-size="11.8" class="mono">Multi-threaded</text>
+    <text x="16" y="107" fill="#94A3B8" font-size="11.8" class="mono">batch engine</text>
   </g>
-  <rect x="0.75" y="0.75" width="184.5" height="120.5" rx="12" stroke="#1E3A52" stroke-width="1.3"/>
+  <rect x="0.75" y="0.75" width="211.5" height="120.5" rx="12" stroke="#1E3A52" stroke-width="1.3"/>
 </svg>
