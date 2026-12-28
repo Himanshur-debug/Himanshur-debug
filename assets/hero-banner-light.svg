@@ -1,0 +1,36 @@
+<svg width="820" height="136" viewBox="0 0 820 136" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Himanshu Rattan — Associate Software Developer I at Jackson Hewitt (.NET Core, C++17, Full-Stack, Flutter, AWS)">
+  <title>Himanshu Rattan — Associate Software Developer I at Jackson Hewitt (.NET Core, C++17, Full-Stack, Flutter, AWS)</title>
+  <defs>
+    <clipPath id="clip-hero-id-light">
+      <rect x="0.75" y="0.75" width="818.5" height="134.5" rx="14"/>
+    </clipPath>
+    <linearGradient id="hero-id-bar-light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0D9488"/>
+      <stop offset="55%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+      @keyframes pulseDot { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      .pulse { animation: pulseDot 2.4s ease-in-out infinite; }
+      .cursor { animation: blink 1.1s step-end infinite; }
+      @media (prefers-reduced-motion: reduce) { .pulse, .cursor { animation: none; } }
+    </style>
+  </defs>
+  <g clip-path="url(#clip-hero-id-light)">
+    <rect x="0.75" y="0.75" width="818.5" height="134.5" rx="14" fill="#F8FAFC"/>
+    <rect x="0" y="0" width="820" height="3.5" fill="url(#hero-id-bar-light)"/>
+    <circle class="pulse" cx="34" cy="22" r="3.8" fill="#0D9488"/>
+    <text x="46" y="26" fill="#0F766E" font-size="11" font-weight="700" letter-spacing="0.7" class="mono">PUNE, INDIA  ·  AWS CERTIFIED</text>
+    <text x="28" y="64" fill="#0F172A" font-size="30" font-weight="800" letter-spacing="-0.6" class="sans">Himanshu Rattan</text>
+    <text x="28" y="90" fill="#334155" font-size="14" font-weight="600" class="sans">Associate SDE I @ Jackson Hewitt</text>
+    <text x="28" y="116" fill="#475569" font-size="11.5" class="mono">&gt; "code and leave else on git"<tspan class="cursor" fill="#0F766E">_</tspan></text>
+    <line x1="440" y1="18" x2="440" y2="118" stroke="#CBD5E1" stroke-width="1" stroke-opacity="0.7"/>
+    <text x="472" y="26" fill="#475569" font-size="10.5" font-weight="700" letter-spacing="1.0" class="mono">CORE STACK</text>
+    <rect x="472" y="40" width="92" height="26" rx="13" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="518.0" y="57" text-anchor="middle" fill="#0F766E" font-size="11.5" font-weight="700" class="mono">.NET Core</text><rect x="572" y="40" width="62" height="26" rx="13" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="603.0" y="57" text-anchor="middle" fill="#0369A1" font-size="11.5" font-weight="700" class="mono">C++17</text><rect x="642" y="40" width="100" height="26" rx="13" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="692.0" y="57" text-anchor="middle" fill="#1D4ED8" font-size="11.5" font-weight="700" class="mono">Full-Stack</text><rect x="472" y="73" width="77" height="26" rx="13" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="510.5" y="90" text-anchor="middle" fill="#0E7490" font-size="11.5" font-weight="700" class="mono">Flutter</text><rect x="557" y="73" width="60" height="26" rx="13" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="587.0" y="90" text-anchor="middle" fill="#9A3412" font-size="11.5" font-weight="700" class="mono">AWS</text>
+    <text x="472" y="116" fill="#475569" font-size="11" class="mono">Backend · Systems · Cloud</text>
+  </g>
+  <rect x="0.75" y="0.75" width="818.5" height="134.5" rx="14" stroke="#CBD5E1" stroke-width="1.3"/>
+</svg>

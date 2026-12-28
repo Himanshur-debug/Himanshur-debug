@@ -1,9 +1,9 @@
 <!-- Full-Width Adaptive Hero Banner -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-identity-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/header-identity-light.svg">
-    <img width="99%" alt="Himanshu Rattan — Associate Software Developer I at Jackson Hewitt (.NET Core, C++17, Full-Stack, Flutter, AWS)" src="./assets/header-identity-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-banner-light.svg">
+    <img width="99%" alt="Himanshu Rattan — Associate Software Developer I at Jackson Hewitt (.NET Core, C++17, Full-Stack, Flutter, AWS)" src="./assets/hero-banner-dark.svg" />
   </picture>
 </p>
 

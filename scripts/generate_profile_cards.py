@@ -3,7 +3,7 @@
 
 Design system invariants enforced automatically:
 - Clean desktop proportions for GitHub's ~828–896px profile README container:
-  - Full-width Hero Identity banner: 820 x 160
+  - Full-width Hero Identity banner: 820 x 136
   - 2-column Direct Connect cards (2 x 2): 400 x 66
 - WCAG 2.1 AA (>= 4.5:1) contrast verified for all dark & light text tokens
 - Strict non-overflow assertions for pills and card subtitles (zero silent drops)
@@ -151,7 +151,7 @@ def svg_card_shell(
 
 def render_hero_identity(theme: str) -> str:
     t = THEMES[theme]
-    w, h = W_HERO, 160
+    w, h = W_HERO, 136
     grad_id = f"hero-id-bar-{theme}"
     extra_defs = f"""<linearGradient id="{grad_id}" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="{t['bar_teal']}"/>
@@ -174,27 +174,27 @@ def render_hero_identity(theme: str) -> str:
     pill_svgs = []
     for row_idx, row in enumerate(pill_rows):
         px = right_x
-        py = 52 + row_idx * 37
+        py = 40 + row_idx * 33
         for label, ck in row:
-            pw = max(60, int(len(label) * 7.6 + 26))
+            pw = max(60, int(len(label) * 7.6 + 24))
             if px + pw > w - 24:
                 raise ValueError(f"Hero identity pill '{label}' overflows x={px + pw} > {w - 24}")
             pill_svgs.append(
-                f'<rect x="{px}" y="{py}" width="{pw}" height="28" rx="14" fill="{t["pill_bg"]}" stroke="{t["pill_border"]}" stroke-width="1"/>'
-                f'<text x="{px + pw / 2:.1f}" y="{py + 18}" text-anchor="middle" fill="{t[ck]}" font-size="11.5" font-weight="700" class="mono">{esc(label)}</text>'
+                f'<rect x="{px}" y="{py}" width="{pw}" height="26" rx="13" fill="{t["pill_bg"]}" stroke="{t["pill_border"]}" stroke-width="1"/>'
+                f'<text x="{px + pw / 2:.1f}" y="{py + 17}" text-anchor="middle" fill="{t[ck]}" font-size="11.5" font-weight="700" class="mono">{esc(label)}</text>'
             )
             px += pw + 8
 
     body = f"""<rect x="0" y="0" width="{w}" height="3.5" fill="url(#{grad_id})"/>
-    <circle class="pulse" cx="34" cy="30" r="4" fill="{t['bar_teal']}"/>
-    <text x="46" y="34" fill="{t['teal']}" font-size="11.5" font-weight="700" letter-spacing="0.7" class="mono">PUNE, INDIA  ·  AWS CERTIFIED</text>
-    <text x="28" y="80" fill="{t['text']}" font-size="36" font-weight="800" letter-spacing="-0.8" class="sans">Himanshu Rattan</text>
-    <text x="28" y="109" fill="{t['sub']}" font-size="15" font-weight="600" class="sans">Associate SDE I @ Jackson Hewitt</text>
-    <text x="28" y="138" fill="{t['muted']}" font-size="12" class="mono">&gt; "code and leave else on git"<tspan class="cursor" fill="{t['teal']}">_</tspan></text>
-    <line x1="440" y1="22" x2="440" y2="138" stroke="{t['border']}" stroke-width="1" stroke-opacity="0.7"/>
-    <text x="{right_x}" y="34" fill="{t['muted']}" font-size="11" font-weight="700" letter-spacing="1.0" class="mono">CORE STACK</text>
+    <circle class="pulse" cx="34" cy="22" r="3.8" fill="{t['bar_teal']}"/>
+    <text x="46" y="26" fill="{t['teal']}" font-size="11" font-weight="700" letter-spacing="0.7" class="mono">PUNE, INDIA  ·  AWS CERTIFIED</text>
+    <text x="28" y="64" fill="{t['text']}" font-size="30" font-weight="800" letter-spacing="-0.6" class="sans">Himanshu Rattan</text>
+    <text x="28" y="90" fill="{t['sub']}" font-size="14" font-weight="600" class="sans">Associate SDE I @ Jackson Hewitt</text>
+    <text x="28" y="116" fill="{t['muted']}" font-size="11.5" class="mono">&gt; "code and leave else on git"<tspan class="cursor" fill="{t['teal']}">_</tspan></text>
+    <line x1="440" y1="18" x2="440" y2="118" stroke="{t['border']}" stroke-width="1" stroke-opacity="0.7"/>
+    <text x="{right_x}" y="26" fill="{t['muted']}" font-size="10.5" font-weight="700" letter-spacing="1.0" class="mono">CORE STACK</text>
     {''.join(pill_svgs)}
-    <text x="{right_x}" y="138" fill="{t['muted']}" font-size="11.5" class="mono">Backend · Systems · Cloud</text>"""
+    <text x="{right_x}" y="116" fill="{t['muted']}" font-size="11" class="mono">Backend · Systems · Cloud</text>"""
 
     return svg_card_shell(
         w=w,
@@ -260,7 +260,7 @@ def build_all() -> dict[Path, str]:
 
     files: dict[Path, str] = {}
     for theme in ("dark", "light"):
-        files[assets_root / f"header-identity-{theme}.svg"] = render_hero_identity(theme)
+        files[assets_root / f"hero-banner-{theme}.svg"] = render_hero_identity(theme)
 
         for key, badge, title, sub, ck in connects:
             files[out / f"link-{key}-{theme}.svg"] = render_connect_card(theme, key, badge, title, sub, ck)
